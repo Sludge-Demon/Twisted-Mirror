@@ -10,9 +10,9 @@ Twisted Mirror embeds files inside existing image, audio, video and PDF containe
 
 <table align="center">
   <tr>
-    <th><a href="https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.0/TwistedMirror-1.0.0-Setup-x64.exe">⬇ Windows Setup</a></th>
-    <th><a href="https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.0/TwistedMirror.exe">⬇ Windows Portable</a></th>
-    <th><a href="https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.0/TwistedMirror">⬇ Linux Standalone</a></th>
+    <th><a href="https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.2/TwistedMirror-1.0.0-Setup-x64.exe">⬇ Windows Setup</a></th>
+    <th><a href="https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.2/TwistedMirror.exe">⬇ Windows Portable</a></th>
+    <th><a href="https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.2/TwistedMirror">⬇ Linux Standalone</a></th>
   </tr>
   <tr>
     <td align="center">Offline installer</td>
