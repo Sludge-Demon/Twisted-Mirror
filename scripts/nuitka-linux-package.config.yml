@@ -1,0 +1,11 @@
+- module-name: 'twisted_mirror.gui'
+  dlls:
+    - by_code:
+        setup_code: |
+          import os
+        filename_code: |
+          [os.path.join(os.environ['TWISTED_MIRROR_RUNTIME_LIBS'], name)
+           for name in sorted(os.listdir(os.environ['TWISTED_MIRROR_RUNTIME_LIBS']))
+           if os.path.isfile(os.path.join(os.environ['TWISTED_MIRROR_RUNTIME_LIBS'], name))]
+      dest_path: '.'
+      when: 'linux'

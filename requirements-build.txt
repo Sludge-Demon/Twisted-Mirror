@@ -1,0 +1,5 @@
+-r requirements.txt
+Nuitka>=2.7,<5
+ordered-set>=4.1
+zstandard>=0.23
+

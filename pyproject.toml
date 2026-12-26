@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "twisted-mirror"
+version = "1.0.0"
+description = "Reversibly embed files inside PNG, WebP, JPEG, GIF, FLAC, MP4, MKV, and PDF hosts."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Twisted Mirror contributors" }]
+dependencies = [
+  "PySide6>=6.8,<6.12",
+  "Pillow>=11,<13",
+  "cryptography>=44,<48",
+  "pypdf>=6.21.4,<7",
+]
+
+[project.scripts]
+twisted-mirror = "twisted_mirror.gui:main"
+twisted-mirror-cli = "twisted_mirror.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+twisted_mirror = ["qml/*.qml", "assets/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
