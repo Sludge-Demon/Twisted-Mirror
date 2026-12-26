@@ -21,8 +21,6 @@ Twisted Mirror embeds files inside existing image, audio, video and PDF containe
   </tr>
 </table>
 
-The default installation location is `C:\Program Files\Twisted Mirror`. Both versions run offline without Python.
-
 ![Twisted Mirror TARGET grid](docs/grid-1.0.0.png)
 
 ## Features
@@ -46,8 +44,6 @@ On Windows, run Setup or launch the portable executable directly. For Linux x86_
 chmod +x TwistedMirror
 ./TwistedMirror
 ```
-
-No installation or Python environment is required.
 
 Settings are stored per user by default. For a portable copy in a writable directory, launch with `--portable` to store settings beside the executable instead.
 
