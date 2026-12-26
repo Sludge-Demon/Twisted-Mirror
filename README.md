@@ -8,7 +8,7 @@ Twisted Mirror embeds files inside existing image, audio, video and PDF containe
 
 ### Windows x64
 
-| [⬇ Download Setup](release/windows-x64/TwistedMirror-1.0.0-Setup-x64.exe?raw=true) | [⬇ Download Portable](release/windows-x64/TwistedMirror.exe?raw=true) |
+| [⬇ Download Setup](https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.0/TwistedMirror-1.0.0-Setup-x64.exe) | [⬇ Download Portable](release/windows-x64/TwistedMirror.exe?raw=true) |
 | --- | --- |
 | Offline installer with Start Menu shortcut and uninstaller. | Standalone executable; no installation required. |
 
