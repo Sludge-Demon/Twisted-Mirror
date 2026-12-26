@@ -7,19 +7,30 @@ Twisted Mirror embeds files inside existing image, audio, video and PDF containe
 ## Download
 
 ### Windows x64
-<div align="center">
-| [⬇ Download Setup](release/windows-x64/TwistedMirror-1.0.0-Setup-x64.exe?raw=true) | [⬇ Download Portable](release/windows-x64/TwistedMirror.exe?raw=true) |
-| --- | --- |
-| Offline installer | Standalone executable |
-</div>
+
+<table align="center">
+  <tr>
+    <th><a href="release/windows-x64/TwistedMirror-1.0.0-Setup-x64.exe?raw=true">⬇ Download Setup</a></th>
+    <th><a href="release/windows-x64/TwistedMirror.exe?raw=true">⬇ Download Portable</a></th>
+  </tr>
+  <tr>
+    <td align="center">Offline installer</td>
+    <td align="center">Standalone executable</td>
+  </tr>
+</table>
+
 The default installation location is `C:\Program Files\Twisted Mirror`. Both versions run offline without Python.
 
 ### Linux x86_64
-<div align="center">
-| [⬇ Download Standalone](LINUX_DOWNLOAD_URL) |
-| --- |
-| Standalone executable |
-</div>
+
+<table align="center">
+  <tr>
+    <th><a href="LINUX_DOWNLOAD_URL">⬇ Download Standalone</a></th>
+  </tr>
+  <tr>
+    <td align="center">Standalone executable</td>
+  </tr>
+</table>
 ![Twisted Mirror TARGET grid](docs/grid-1.0.0.png)
 
 ## Features
