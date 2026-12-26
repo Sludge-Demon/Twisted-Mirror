@@ -17,6 +17,7 @@ Twisted Mirror embeds files inside existing image, audio, video and PDF containe
   <tr>
     <td align="center">Offline installer</td>
     <td align="center">Standalone executable</td>
+    <td align="center">Standalone executable</td>
   </tr>
 </table>
 
