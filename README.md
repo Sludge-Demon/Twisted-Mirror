@@ -8,11 +8,17 @@ Twisted Mirror embeds files inside existing image, audio, video and PDF containe
 
 ### Windows x64
 
-| [⬇ Download Setup](https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.0/TwistedMirror-1.0.0-Setup-x64.exe) | [⬇ Download Portable](https://github.com/Sludge-Demon/Twisted-Mirror/releases/download/v1.0.0/TwistedMirror.exe) |
+| [⬇ Download Setup](release/windows-x64/TwistedMirror-1.0.0-Setup-x64.exe?raw=true) | [⬇ Download Portable](release/windows-x64/TwistedMirror.exe?raw=true) |
 | --- | --- |
 | Offline installer with Start Menu shortcut and uninstaller. | Standalone executable; no installation required. |
 
 The default installation location is `C:\Program Files\Twisted Mirror`. Both versions run offline without Python.
+
+### Linux x86_64
+
+| [⬇ Download Standalone](LINUX_DOWNLOAD_URL) |
+| --- |
+| Single standalone executable; no installation or extraction required. |
 
 ![Twisted Mirror TARGET grid](docs/grid-1.0.0.png)
 
@@ -29,9 +35,18 @@ The default installation location is `C:\Program Files\Twisted Mirror`. Both ver
 - **Command line:** embed, inspect, verify, extract and remove capsules from scripts.
 - **Integrity verification:** verified writes, byte-exact extraction and restoration of the original host on supported removal paths.
 
+**Interface screenshots:** [Mixed-media Grid](docs/mixed-media-grid-1.0.0.png) · [Document viewer](docs/document-viewer-1.0.0.png) · [Folder import](docs/pending-folder-import-1.0.0.png) · [Toolbar editor](docs/toolbar-order-1.0.0.png) · [Interface settings](docs/settings-interface-1.0.0.png) · [Privacy settings](docs/settings-privacy-1.0.0.png)
+
 ## Installation and settings
 
-On Windows, run Setup or launch the portable executable directly. For Linux x86_64, extract the portable archive from the **Releases** section, make the binary executable if needed, and run `./TwistedMirror`.
+On Windows, run Setup or launch the portable executable directly. For Linux x86_64, download the standalone `TwistedMirror` file. Open a terminal in the download directory and run:
+
+```bash
+chmod +x TwistedMirror
+./TwistedMirror
+```
+
+No installation or Python environment is required.
 
 Settings are stored per user by default. For a portable copy in a writable directory, launch with `--portable` to store settings beside the executable instead.
 
