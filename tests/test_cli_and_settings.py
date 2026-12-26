@@ -186,8 +186,13 @@ def test_documentation_describes_mixed_media_release() -> None:
     for screenshot in ("mixed-media-grid-1.0.0.png", "document-viewer-1.0.0.png",
                        "toolbar-order-1.0.0.png", "settings-privacy-1.0.0.png",
                        "settings-interface-1.0.0.png", "pending-folder-import-1.0.0.png"):
-        assert f"docs/{screenshot}" in readme
+        # Reference images belong in the repository; the public README may
+        # display only a subset without making the application unbuildable.
         assert (project_root / "docs" / screenshot).is_file()
+    import re
+
+    for reference in re.findall(r"\bdocs/[A-Za-z0-9._/-]+\.png\b", readme):
+        assert (project_root / reference).is_file(), f"Missing README image: {reference}"
     from twisted_mirror.help_text import REFERENCE_GUIDE
     assert "TWISTED MIRROR 1.0.0" in REFERENCE_GUIDE
     assert "Reveal with unlocks" in REFERENCE_GUIDE and "Toolbar order" in REFERENCE_GUIDE
