@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="720" viewBox="0 0 1400 720">
+  <defs>
+    <style>
+      .bg{fill:#0e1116}.window{fill:#111419;stroke:#394354;stroke-width:2}.head{fill:#202631}.pane{fill:#151a22;stroke:#303a49}.button{fill:#29313e;stroke:#465164}.ink{fill:#e8edf5;font-family:Segoe UI,DejaVu Sans,sans-serif}.muted{fill:#9da8b8;font-family:Segoe UI,DejaVu Sans,sans-serif}.accent{fill:#8da7ff;font-family:Segoe UI,DejaVu Sans,sans-serif}.small{font-size:13px}.body{font-size:16px}.title{font-size:18px;font-weight:600}.icon{font-size:28px}
+    </style>
+  </defs>
+  <rect width="1400" height="720" class="bg"/>
+  <text x="40" y="43" class="ink title">Internal viewers</text>
+  <text x="40" y="66" class="muted small">Verified session copies can also be handed to the operating system's default application.</text>
+
+  <g transform="translate(30 88)">
+    <rect width="790" height="600" rx="10" class="window"/>
+    <rect width="790" height="52" rx="10" class="head"/>
+    <text x="16" y="34" class="accent icon">≡</text>
+    <text x="52" y="25" class="ink title">notes.txt</text>
+    <text x="52" y="43" class="muted small">Editable text copy</text>
+    <g transform="translate(690 10)" class="ink" text-anchor="middle"><rect width="34" height="32" rx="5" class="button"/><text x="17" y="22">↗</text><rect x="42" width="34" height="32" rx="5" class="button"/><text x="59" y="22">▣</text><rect x="84" width="34" height="32" rx="5" class="button"/><text x="101" y="22">×</text></g>
+    <rect x="14" y="66" width="762" height="482" rx="7" fill="#12161c"/>
+    <text x="42" y="108" class="ink title">A reflected document</text>
+    <text x="42" y="145" class="ink body">The document reader keeps long text scrollable, selectable, and editable.</text>
+    <text x="42" y="171" class="ink body">Detected encoding and line endings remain visible in the status bar.</text>
+    <text x="42" y="224" class="ink body">Saving writes a new copy. It never changes the bytes inside the capsule</text>
+    <text x="42" y="250" class="ink body">or silently overwrites the source. EPUB files use the same reader with a</text>
+    <text x="42" y="276" class="ink body">chapter sidebar and clean, read-only reading text.</text>
+    <rect x="0" y="562" width="790" height="38" rx="8" class="head"/>
+    <text x="16" y="586" class="muted small">UTF-8</text><text x="104" y="586" class="muted small">LF</text><text x="618" y="586" class="accent small">Verified session copy</text>
+  </g>
+
+  <g transform="translate(842 88)">
+    <rect width="528" height="600" rx="10" class="window"/>
+    <rect width="528" height="52" rx="10" class="head"/>
+    <text x="16" y="35" class="accent icon">♫</text>
+    <text x="52" y="25" class="ink title">archive.ogg</text>
+    <text x="52" y="43" class="muted small">Local verified session copy</text>
+    <g transform="translate(438 10)" class="ink" text-anchor="middle"><rect width="34" height="32" rx="5" class="button"/><text x="17" y="22">↗</text><rect x="42" width="34" height="32" rx="5" class="button"/><text x="59" y="22">×</text></g>
+    <circle cx="264" cy="210" r="92" fill="#242d3a" stroke="#596579" stroke-width="2"/>
+    <circle cx="264" cy="210" r="59" fill="#171d27" stroke="#3e4960"/>
+    <circle cx="264" cy="210" r="18" fill="#8da7ff"/>
+    <text x="264" y="218" class="ink title" text-anchor="middle" fill="#111419">♫</text>
+    <text x="264" y="328" class="ink title" text-anchor="middle">archive.ogg</text>
+    <rect x="52" y="358" width="424" height="5" rx="2" fill="#394354"/>
+    <rect x="52" y="358" width="184" height="5" rx="2" fill="#8da7ff"/>
+    <circle cx="236" cy="360" r="8" fill="#8da7ff"/>
+    <text x="52" y="389" class="muted small">01:36</text><text x="476" y="389" class="muted small" text-anchor="end">03:42</text>
+    <g transform="translate(105 418)" class="ink" text-anchor="middle">
+      <rect width="42" height="38" rx="6" class="button"/><text x="21" y="25">■</text>
+      <rect x="52" width="42" height="38" rx="6" class="button"/><text x="73" y="25">▶</text>
+      <rect x="104" width="42" height="38" rx="6" class="button"/><text x="125" y="25">◖</text>
+      <rect x="162" y="17" width="146" height="4" rx="2" fill="#394354"/><rect x="162" y="17" width="103" height="4" rx="2" fill="#8da7ff"/><circle cx="265" cy="19" r="7" fill="#8da7ff"/>
+      <text x="338" y="25" class="muted small">72%</text>
+    </g>
+    <text x="264" y="500" class="muted small" text-anchor="middle">Play · Pause · Stop · Seek · Volume · Mute</text>
+    <rect x="0" y="562" width="528" height="38" rx="8" class="head"/>
+    <text x="16" y="586" class="muted small">Offline playback · seekable</text>
+    <text x="508" y="586" class="accent small" text-anchor="end">↗ Default player</text>
+  </g>
+</svg>
