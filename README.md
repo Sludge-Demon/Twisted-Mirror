@@ -38,8 +38,6 @@ The default installation location is `C:\Program Files\Twisted Mirror`. Both ver
 - **Command line:** embed, inspect, verify, extract and remove capsules from scripts.
 - **Integrity verification:** verified writes, byte-exact extraction and restoration of the original host on supported removal paths.
 
-**Interface screenshots:** [Mixed-media Grid](docs/mixed-media-grid-1.0.0.png) · [Document viewer](docs/document-viewer-1.0.0.png) · [Folder import](docs/pending-folder-import-1.0.0.png) · [Toolbar editor](docs/toolbar-order-1.0.0.png) · [Interface settings](docs/settings-interface-1.0.0.png) · [Privacy settings](docs/settings-privacy-1.0.0.png)
-
 ## Installation and settings
 
 On Windows, run Setup or launch the portable executable directly. For Linux x86_64, download the standalone `TwistedMirror` file. Open a terminal in the download directory and run:
